@@ -1,0 +1,51 @@
+vehicle_id,license_plate,model,year_of_manufacture,color,fuel_type,mileage_km,daily_rate_eur,purchase_price_eur,berlin_hub,arrival_date,status
+MM-MER-001,B-MI 1201,Mercedes-Benz EQA,2025,Silver,Electric,27382,100,49950,Friedrichshain,2025-08-10,Available
+MM-MER-002,B-MI 1202,Mercedes-Benz A-Class,2023,Black,Plug-in Hybrid,58066,82,49000,Friedrichshain,2023-07-15,Available
+MM-MER-003,B-MI 1203,Mercedes-Benz EQA,2023,Blue,Electric,20186,97,52650,Mitte,2024-03-14,Charging
+MM-MER-004,B-MI 1204,Mercedes-Benz A-Class,2021,Grey,Plug-in Hybrid,60594,88,47950,Kreuzberg,2022-02-22,In Use
+MM-MER-005,B-MI 1205,Mercedes-Benz Sprinter,2023,White,Diesel,27423,115,43300,Charlottenburg,2023-02-24,Available
+MM-MER-006,B-MI 1206,Mercedes-Benz A-Class,2021,White,Petrol,43987,73,43750,Friedrichshain,2021-06-02,In Use
+MM-MER-007,B-MI 1207,Mercedes-Benz Sprinter,2025,Silver,Diesel,24895,125,48550,BER Airport,2025-10-20,Available
+MM-MER-008,B-MI 1208,Mercedes-Benz A-Class,2025,Grey,Petrol,16005,78,39650,Prenzlauer Berg,2025-03-04,Available
+MM-MER-009,B-MI 1209,Mercedes-Benz A-Class,2022,Silver,Plug-in Hybrid,58149,79,51200,Mitte,2022-10-08,In Use
+MM-MER-010,B-MI 1210,Mercedes-Benz EQA,2023,Silver,Electric,21021,94,48600,Charlottenburg,2024-02-17,In Use
+MM-MER-011,B-MI 1211,Mercedes-Benz Sprinter,2025,White,Diesel,27559,101,42900,Friedrichshain,2025-06-26,Available
+MM-MER-012,B-MI 1212,Mercedes-Benz Sprinter,2024,Grey,Diesel,28669,102,44850,BER Airport,2025-02-22,Available
+MM-MER-013,B-MI 1213,Mercedes-Benz A-Class,2023,Silver,Plug-in Hybrid,49252,95,45350,Friedrichshain,2024-02-04,Available
+MM-MER-014,B-MI 1214,Mercedes-Benz A-Class,2024,Grey,Plug-in Hybrid,50128,84,49350,Prenzlauer Berg,2024-09-11,Maintenance
+MM-MER-015,B-MI 1215,Mercedes-Benz Sprinter,2023,White,Diesel,73941,119,43650,Prenzlauer Berg,2024-03-18,Available
+MM-MER-016,B-MI 1216,Mercedes-Benz EQA,2023,Silver,Electric,36373,92,52550,Friedrichshain,2024-01-25,Available
+MM-MER-017,B-MI 1217,Mercedes-Benz eSprinter,2024,Silver,Electric,71283,130,73500,Friedrichshain,2024-03-13,Available
+MM-MER-018,B-MI 1218,Mercedes-Benz EQA,2025,Black,Electric,14470,89,52550,Kreuzberg,2025-12-27,Charging
+MM-MER-019,B-MI 1219,Mercedes-Benz EQA,2023,Silver,Electric,21680,97,48250,BER Airport,2024-03-30,Charging
+MM-MER-020,B-MI 1220,Mercedes-Benz A-Class,2024,Black,Plug-in Hybrid,22394,90,47250,Friedrichshain,2024-05-27,Maintenance
+MM-MER-021,B-MI 1221,Mercedes-Benz A-Class,2022,White,Petrol,110201,69,41550,Mitte,2022-09-17,In Use
+MM-MER-022,B-MI 1222,Mercedes-Benz EQA,2024,Blue,Electric,28016,89,50550,Charlottenburg,2024-03-11,Available
+MM-MER-023,B-MI 1223,Mercedes-Benz EQA,2023,Grey,Electric,80860,100,55150,Kreuzberg,2023-07-21,Charging
+MM-MER-024,B-MI 1224,Mercedes-Benz A-Class,2024,White,Petrol,31784,77,42200,Charlottenburg,2024-10-06,Maintenance
+MM-MER-025,B-MI 1225,Mercedes-Benz A-Class,2025,White,Petrol,16682,84,40300,Charlottenburg,2025-12-02,Available
+MM-MER-026,B-MI 1226,Mercedes-Benz Sprinter,2023,Blue,Diesel,69198,122,48900,BER Airport,2023-06-30,In Use
+MM-MER-027,B-MI 1227,Mercedes-Benz EQA,2024,White,Electric,38035,95,48650,Prenzlauer Berg,2024-11-03,Available
+MM-MER-028,B-MI 1228,Mercedes-Benz Sprinter,2025,White,Diesel,9844,105,44650,Mitte,2025-09-22,Available
+MM-MER-029,B-MI 1229,Mercedes-Benz EQA,2021,Silver,Electric,53391,95,52850,Charlottenburg,2021-09-15,Available
+MM-MER-030,B-MI 1230,Mercedes-Benz EQA,2024,Grey,Electric,35628,100,55300,Friedrichshain,2024-10-09,Available
+MM-MER-031,B-MI 1231,Mercedes-Benz Sprinter,2026,Blue,Diesel,894,105,46700,Friedrichshain,2026-11-26,Maintenance
+MM-MER-032,B-MI 1232,Mercedes-Benz A-Class,2025,Black,Plug-in Hybrid,7199,82,45950,Prenzlauer Berg,2026-03-01,Available
+MM-MER-033,B-MI 1233,Mercedes-Benz EQA,2024,White,Electric,34647,98,55150,Mitte,2024-08-25,Available
+MM-MER-034,B-MI 1234,Mercedes-Benz Sprinter,2022,Blue,Diesel,41153,110,45850,Mitte,2022-08-09,Available
+MM-MER-035,B-MI 1235,Mercedes-Benz Sprinter,2023,White,Diesel,49190,112,42550,Mitte,2023-02-07,Maintenance
+MM-MER-036,B-MI 1236,Mercedes-Benz A-Class,2025,Black,Petrol,44913,71,44700,Kreuzberg,2025-04-04,Maintenance
+MM-MER-037,B-MI 1237,Mercedes-Benz EQA,2022,Blue,Electric,50435,104,52150,Kreuzberg,2022-12-24,Maintenance
+MM-MER-038,B-MI 1238,Mercedes-Benz Sprinter,2021,Grey,Diesel,74718,110,39200,Charlottenburg,2021-11-02,Maintenance
+MM-MER-039,B-MI 1239,Mercedes-Benz Sprinter,2021,White,Diesel,108546,99,39300,BER Airport,2021-07-03,Maintenance
+MM-MER-040,B-MI 1240,Mercedes-Benz A-Class,2023,Silver,Plug-in Hybrid,53419,90,51100,Friedrichshain,2024-03-26,Available
+MM-MER-041,B-MI 1241,Mercedes-Benz A-Class,2024,Grey,Petrol,26465,81,40400,Kreuzberg,2025-01-30,Available
+MM-MER-042,B-MI 1242,Mercedes-Benz A-Class,2021,Black,Plug-in Hybrid,93485,79,48700,Mitte,2022-03-26,Charging
+MM-MER-043,B-MI 1243,Mercedes-Benz A-Class,2023,Grey,Plug-in Hybrid,54491,85,51950,Prenzlauer Berg,2023-07-19,In Use
+MM-MER-044,B-MI 1244,Mercedes-Benz A-Class,2026,Black,Petrol,6052,70,41750,Friedrichshain,2026-04-29,Available
+MM-MER-045,B-MI 1245,Mercedes-Benz Sprinter,2023,Grey,Diesel,23655,117,49750,BER Airport,2023-05-18,Available
+MM-MER-046,B-MI 1246,Mercedes-Benz A-Class,2024,Grey,Petrol,32201,78,42100,Kreuzberg,2024-09-13,In Use
+MM-MER-047,B-MI 1247,Mercedes-Benz A-Class,2023,Blue,Petrol,41005,79,44850,BER Airport,2024-01-05,In Use
+MM-MER-048,B-MI 1248,Mercedes-Benz EQA,2023,Silver,Electric,54785,91,55100,Mitte,2024-02-12,In Use
+MM-MER-049,B-MI 1249,Mercedes-Benz A-Class,2025,Black,Petrol,33557,76,41150,Prenzlauer Berg,2025-05-09,In Use
+MM-MER-050,B-MI 1250,Mercedes-Benz A-Class,2023,Black,Petrol,55659,72,43100,Kreuzberg,2023-10-11,In Use

@@ -1,0 +1,51 @@
+vehicle_id,license_plate,model,year_of_manufacture,color,fuel_type,mileage_km,daily_rate_eur,purchase_price_eur,berlin_hub,arrival_date,status
+MM-TES-001,B-MI 1001,Tesla Model Y,2022,Blue,Electric,83562,108,55200,Charlottenburg,2022-10-21,Charging
+MM-TES-002,B-MI 1002,Tesla Model Y,2024,White,Electric,30200,89,55050,Mitte,2025-02-28,Available
+MM-TES-003,B-MI 1003,Tesla Model 3,2022,Black,Electric,65909,87,43850,BER Airport,2023-01-17,Maintenance
+MM-TES-004,B-MI 1004,Tesla Model Y,2025,Black,Electric,22735,106,49800,Prenzlauer Berg,2025-10-21,Available
+MM-TES-005,B-MI 1005,Tesla Model Y,2024,White,Electric,17341,102,46500,Prenzlauer Berg,2024-07-08,In Use
+MM-TES-006,B-MI 1006,Tesla Model 3,2024,Grey,Electric,50443,91,48500,Charlottenburg,2024-10-17,Charging
+MM-TES-007,B-MI 1007,Tesla Model Y,2024,Silver,Electric,37343,93,45800,BER Airport,2024-10-20,In Use
+MM-TES-008,B-MI 1008,Tesla Model Y,2024,Blue,Electric,37251,92,55250,Friedrichshain,2024-09-07,In Use
+MM-TES-009,B-MI 1009,Tesla Model Y,2025,Silver,Electric,13003,98,54000,Kreuzberg,2025-11-07,In Use
+MM-TES-010,B-MI 1010,Tesla Model Y,2024,Black,Electric,24478,93,55750,Kreuzberg,2024-09-09,Maintenance
+MM-TES-011,B-MI 1011,Tesla Model Y,2025,Grey,Electric,35010,103,53400,Kreuzberg,2025-08-04,In Use
+MM-TES-012,B-MI 1012,Tesla Model Y,2023,White,Electric,91703,92,52200,Friedrichshain,2023-02-18,Charging
+MM-TES-013,B-MI 1013,Tesla Model 3,2024,Blue,Electric,70074,99,43200,BER Airport,2024-05-04,Available
+MM-TES-014,B-MI 1014,Tesla Model Y,2022,Black,Electric,74621,103,54500,Charlottenburg,2022-04-16,Charging
+MM-TES-015,B-MI 1015,Tesla Model 3,2024,Blue,Electric,52921,99,43950,Mitte,2024-04-02,Available
+MM-TES-016,B-MI 1016,Tesla Model Y,2024,Silver,Electric,45709,104,54650,Mitte,2024-10-09,In Use
+MM-TES-017,B-MI 1017,Tesla Model 3,2024,Grey,Electric,46895,97,43500,Charlottenburg,2024-09-01,Available
+MM-TES-018,B-MI 1018,Tesla Model Y,2022,White,Electric,29893,91,45850,Kreuzberg,2022-08-12,In Use
+MM-TES-019,B-MI 1019,Tesla Model Y,2026,Grey,Electric,14197,103,50350,BER Airport,2026-02-14,In Use
+MM-TES-020,B-MI 1020,Tesla Model Y,2024,Black,Electric,25859,108,50500,Charlottenburg,2024-04-28,Available
+MM-TES-021,B-MI 1021,Tesla Model Y,2025,Black,Electric,19368,106,45800,Charlottenburg,2025-02-18,Charging
+MM-TES-022,B-MI 1022,Tesla Model Y,2022,Black,Electric,45101,105,47250,Mitte,2022-02-11,Charging
+MM-TES-023,B-MI 1023,Tesla Model 3,2023,White,Electric,81378,90,42450,Prenzlauer Berg,2023-09-01,In Use
+MM-TES-024,B-MI 1024,Tesla Model 3,2025,White,Electric,12476,82,45300,Kreuzberg,2025-09-28,Charging
+MM-TES-025,B-MI 1025,Tesla Model Y,2025,Grey,Electric,10272,109,50400,Charlottenburg,2025-05-30,Charging
+MM-TES-026,B-MI 1026,Tesla Model Y,2025,White,Electric,25444,107,53800,Mitte,2025-02-14,In Use
+MM-TES-027,B-MI 1027,Tesla Model Y,2023,Silver,Electric,31500,106,47150,Mitte,2024-02-10,Available
+MM-TES-028,B-MI 1028,Tesla Model 3,2026,Silver,Electric,17363,82,45150,Prenzlauer Berg,2026-03-03,In Use
+MM-TES-029,B-MI 1029,Tesla Model 3,2021,Black,Electric,68036,87,44400,BER Airport,2021-04-24,Available
+MM-TES-030,B-MI 1030,Tesla Model 3,2023,Blue,Electric,78345,90,43600,Kreuzberg,2023-03-21,In Use
+MM-TES-031,B-MI 1031,Tesla Model Y,2024,Silver,Electric,30369,102,46950,Friedrichshain,2024-08-25,Charging
+MM-TES-032,B-MI 1032,Tesla Model Y,2024,Black,Electric,29487,102,45400,Prenzlauer Berg,2024-08-18,Available
+MM-TES-033,B-MI 1033,Tesla Model Y,2025,White,Electric,21689,89,53900,BER Airport,2025-04-04,Available
+MM-TES-034,B-MI 1034,Tesla Model 3,2021,Black,Electric,110339,95,43900,Friedrichshain,2021-04-25,Maintenance
+MM-TES-035,B-MI 1035,Tesla Model 3,2023,White,Electric,51892,92,46450,Mitte,2023-04-06,Available
+MM-TES-036,B-MI 1036,Tesla Model Y,2024,Blue,Electric,44009,93,48750,Mitte,2024-11-04,Available
+MM-TES-037,B-MI 1037,Tesla Model 3,2024,Silver,Electric,23120,84,45550,Mitte,2024-07-11,Charging
+MM-TES-038,B-MI 1038,Tesla Model Y,2025,Black,Electric,27416,89,55300,BER Airport,2025-07-25,In Use
+MM-TES-039,B-MI 1039,Tesla Model Y,2026,Grey,Electric,16769,100,48800,Charlottenburg,2026-04-19,Available
+MM-TES-040,B-MI 1040,Tesla Model 3,2025,Grey,Electric,24250,97,43550,Mitte,2025-09-24,In Use
+MM-TES-041,B-MI 1041,Tesla Model Y,2022,Grey,Electric,103397,90,55450,Mitte,2022-08-01,Available
+MM-TES-042,B-MI 1042,Tesla Model 3,2024,White,Electric,41027,97,43500,Charlottenburg,2025-01-31,Maintenance
+MM-TES-043,B-MI 1043,Tesla Model Y,2023,Blue,Electric,74100,92,46400,Mitte,2023-10-23,Available
+MM-TES-044,B-MI 1044,Tesla Model 3,2024,Black,Electric,34732,88,43400,Charlottenburg,2025-02-12,Available
+MM-TES-045,B-MI 1045,Tesla Model 3,2026,White,Electric,20641,92,43900,Kreuzberg,2026-02-05,Maintenance
+MM-TES-046,B-MI 1046,Tesla Model Y,2026,Black,Electric,13324,106,47350,Mitte,2026-04-29,Charging
+MM-TES-047,B-MI 1047,Tesla Model Y,2024,Black,Electric,44420,98,48550,Charlottenburg,2024-12-26,In Use
+MM-TES-048,B-MI 1048,Tesla Model 3,2023,White,Electric,57010,98,43450,Friedrichshain,2023-07-18,Available
+MM-TES-049,B-MI 1049,Tesla Model 3,2025,Grey,Electric,13354,93,48500,Friedrichshain,2025-10-24,Available
+MM-TES-050,B-MI 1050,Tesla Model 3,2025,Grey,Electric,26615,86,42400,Prenzlauer Berg,2025-10-12,In Use

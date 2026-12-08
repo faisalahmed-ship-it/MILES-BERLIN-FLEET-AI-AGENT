@@ -1,0 +1,51 @@
+vehicle_id,license_plate,model,year_of_manufacture,color,fuel_type,mileage_km,daily_rate_eur,purchase_price_eur,berlin_hub,arrival_date,status
+MM-AUD-001,B-MI 1101,Audi A3 Sportback e-hybrid,2026,Black,Plug-in Hybrid,5070,88,46350,Charlottenburg,2026-09-16,Charging
+MM-AUD-002,B-MI 1102,Audi A3 Sportback,2025,Blue,Petrol,7911,73,41350,BER Airport,2025-11-08,Maintenance
+MM-AUD-003,B-MI 1103,Audi Q4 e-tron,2023,Black,Electric,34314,93,57350,Prenzlauer Berg,2023-07-17,In Use
+MM-AUD-004,B-MI 1104,Audi Q4 e-tron,2022,Grey,Electric,73429,100,54900,Prenzlauer Berg,2022-11-05,In Use
+MM-AUD-005,B-MI 1105,Audi Q4 e-tron,2021,Silver,Electric,72156,93,54800,BER Airport,2021-05-12,In Use
+MM-AUD-006,B-MI 1106,Audi Q4 e-tron,2024,White,Electric,13562,106,52400,Kreuzberg,2025-02-12,Available
+MM-AUD-007,B-MI 1107,Audi Q4 Sportback e-tron,2024,White,Electric,44968,114,60300,Prenzlauer Berg,2025-03-31,Maintenance
+MM-AUD-008,B-MI 1108,Audi Q4 e-tron,2025,White,Electric,28451,100,51500,Charlottenburg,2025-02-07,Available
+MM-AUD-009,B-MI 1109,Audi Q4 Sportback e-tron,2025,Black,Electric,16099,114,58450,Charlottenburg,2025-02-15,Charging
+MM-AUD-010,B-MI 1110,Audi A3 Sportback,2023,Black,Petrol,68874,75,36500,Charlottenburg,2023-02-16,Available
+MM-AUD-011,B-MI 1111,Audi Q4 Sportback e-tron,2024,White,Electric,41778,95,53600,Kreuzberg,2024-03-22,Charging
+MM-AUD-012,B-MI 1112,Audi A3 Sportback e-hybrid,2024,Grey,Plug-in Hybrid,19814,82,47550,Kreuzberg,2024-08-30,Available
+MM-AUD-013,B-MI 1113,Audi A3 Sportback,2022,Blue,Petrol,44176,69,40000,Kreuzberg,2022-06-02,Available
+MM-AUD-014,B-MI 1114,Audi A3 Sportback,2026,White,Petrol,3129,69,39200,Charlottenburg,2026-09-26,In Use
+MM-AUD-015,B-MI 1115,Audi A3 Sportback e-hybrid,2026,Grey,Plug-in Hybrid,5080,87,45050,Charlottenburg,2026-09-08,Available
+MM-AUD-016,B-MI 1116,Audi Q4 Sportback e-tron,2022,Black,Electric,77630,108,53700,Friedrichshain,2022-12-06,Available
+MM-AUD-017,B-MI 1117,Audi A3 Sportback e-hybrid,2025,White,Plug-in Hybrid,8195,85,48050,Kreuzberg,2025-12-22,Available
+MM-AUD-018,B-MI 1118,Audi Q4 e-tron,2025,Black,Electric,28332,108,51600,Charlottenburg,2025-05-04,Available
+MM-AUD-019,B-MI 1119,Audi Q4 Sportback e-tron,2025,White,Electric,33642,106,60450,Prenzlauer Berg,2025-05-18,Available
+MM-AUD-020,B-MI 1120,Audi Q4 e-tron,2022,Silver,Electric,125756,99,57950,Mitte,2022-02-01,Available
+MM-AUD-021,B-MI 1121,Audi Q4 e-tron,2024,Blue,Electric,29064,102,54900,Friedrichshain,2024-12-08,In Use
+MM-AUD-022,B-MI 1122,Audi Q4 e-tron,2023,Grey,Electric,73140,89,53400,Charlottenburg,2023-08-17,Available
+MM-AUD-023,B-MI 1123,Audi Q4 e-tron,2021,Black,Electric,138143,99,54550,Prenzlauer Berg,2021-11-04,Available
+MM-AUD-024,B-MI 1124,Audi Q4 e-tron,2025,Black,Electric,20225,94,48300,Friedrichshain,2025-02-02,Maintenance
+MM-AUD-025,B-MI 1125,Audi Q4 e-tron,2026,White,Electric,14857,108,48400,Prenzlauer Berg,2026-03-25,Available
+MM-AUD-026,B-MI 1126,Audi A3 Sportback,2023,Blue,Petrol,96556,75,35800,Mitte,2023-03-07,Maintenance
+MM-AUD-027,B-MI 1127,Audi A3 Sportback,2024,Blue,Petrol,43934,77,41050,Kreuzberg,2025-03-01,Available
+MM-AUD-028,B-MI 1128,Audi A3 Sportback e-hybrid,2026,Black,Plug-in Hybrid,7988,85,48850,Mitte,2026-04-18,In Use
+MM-AUD-029,B-MI 1129,Audi Q4 Sportback e-tron,2024,Grey,Electric,44670,104,53550,Kreuzberg,2024-09-13,Available
+MM-AUD-030,B-MI 1130,Audi Q4 e-tron,2023,White,Electric,61365,98,48000,Kreuzberg,2023-10-27,Available
+MM-AUD-031,B-MI 1131,Audi A3 Sportback e-hybrid,2023,White,Plug-in Hybrid,92292,89,43750,Prenzlauer Berg,2023-03-11,Available
+MM-AUD-032,B-MI 1132,Audi A3 Sportback,2023,Black,Petrol,57223,72,39300,Charlottenburg,2023-11-03,In Use
+MM-AUD-033,B-MI 1133,Audi A3 Sportback,2025,White,Petrol,28778,78,40800,Charlottenburg,2025-05-11,Available
+MM-AUD-034,B-MI 1134,Audi Q4 Sportback e-tron,2025,Silver,Electric,9621,114,56700,Kreuzberg,2025-10-01,Charging
+MM-AUD-035,B-MI 1135,Audi Q4 e-tron,2021,Silver,Electric,120324,90,52500,Mitte,2021-05-27,In Use
+MM-AUD-036,B-MI 1136,Audi Q4 Sportback e-tron,2025,Black,Electric,7545,108,53200,Charlottenburg,2026-02-01,Available
+MM-AUD-037,B-MI 1137,Audi Q4 Sportback e-tron,2022,Grey,Electric,124817,97,55300,Friedrichshain,2022-02-25,Maintenance
+MM-AUD-038,B-MI 1138,Audi Q4 Sportback e-tron,2021,Black,Electric,40122,110,60550,Kreuzberg,2021-05-15,In Use
+MM-AUD-039,B-MI 1139,Audi Q4 e-tron,2024,Grey,Electric,39630,104,54550,Mitte,2024-02-22,In Use
+MM-AUD-040,B-MI 1140,Audi A3 Sportback,2025,White,Petrol,27416,75,39900,Kreuzberg,2025-06-11,Available
+MM-AUD-041,B-MI 1141,Audi Q4 e-tron,2024,Silver,Electric,44402,90,55250,Mitte,2024-02-11,In Use
+MM-AUD-042,B-MI 1142,Audi Q4 e-tron,2023,White,Electric,72913,96,54400,Prenzlauer Berg,2023-12-28,Available
+MM-AUD-043,B-MI 1143,Audi A3 Sportback e-hybrid,2026,White,Plug-in Hybrid,7822,81,46200,BER Airport,2026-02-05,Maintenance
+MM-AUD-044,B-MI 1144,Audi A3 Sportback,2022,Grey,Petrol,51958,69,38950,Kreuzberg,2022-12-06,In Use
+MM-AUD-045,B-MI 1145,Audi A3 Sportback e-hybrid,2022,Silver,Plug-in Hybrid,108467,84,47700,Kreuzberg,2022-08-08,Maintenance
+MM-AUD-046,B-MI 1146,Audi A3 Sportback e-hybrid,2023,Silver,Plug-in Hybrid,33241,82,45200,Mitte,2024-02-01,In Use
+MM-AUD-047,B-MI 1147,Audi Q4 Sportback e-tron,2023,Grey,Electric,67416,96,56500,Kreuzberg,2023-07-09,In Use
+MM-AUD-048,B-MI 1148,Audi Q4 e-tron,2025,White,Electric,7459,91,53850,Kreuzberg,2025-12-20,In Use
+MM-AUD-049,B-MI 1149,Audi A3 Sportback e-hybrid,2025,Black,Plug-in Hybrid,35901,79,47250,Kreuzberg,2025-04-03,Available
+MM-AUD-050,B-MI 1150,Audi Q4 e-tron,2023,Silver,Electric,90560,97,47700,Friedrichshain,2023-07-13,Maintenance

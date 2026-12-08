@@ -1,0 +1,51 @@
+vehicle_id,license_plate,model,year_of_manufacture,color,fuel_type,mileage_km,daily_rate_eur,purchase_price_eur,berlin_hub,arrival_date,status
+MM-VW-001,B-MI 1151,VW Golf,2024,Grey,Petrol,27273,50,34800,Charlottenburg,2024-10-04,Available
+MM-VW-002,B-MI 1152,VW Polo,2023,White,Petrol,88860,47,27150,Mitte,2023-08-20,In Use
+MM-VW-003,B-MI 1153,VW ID.4,2021,Silver,Electric,36492,75,42350,Charlottenburg,2022-02-02,Charging
+MM-VW-004,B-MI 1154,VW Polo,2024,Black,Petrol,13788,42,23300,Mitte,2025-02-28,Available
+MM-VW-005,B-MI 1155,VW Golf,2022,Grey,Petrol,69153,49,31950,BER Airport,2022-10-16,Available
+MM-VW-006,B-MI 1156,VW Polo,2021,Black,Petrol,61460,39,21750,Prenzlauer Berg,2021-08-25,Available
+MM-VW-007,B-MI 1157,VW ID.4,2021,Blue,Electric,116000,79,44750,Prenzlauer Berg,2021-02-03,Charging
+MM-VW-008,B-MI 1158,VW ID.4,2026,Black,Electric,1482,84,46000,BER Airport,2026-10-11,Available
+MM-VW-009,B-MI 1159,VW Golf,2026,Grey,Petrol,13770,58,35150,Charlottenburg,2026-02-22,Available
+MM-VW-010,B-MI 1160,VW Golf,2023,Black,Diesel,29278,58,35150,Mitte,2024-02-05,In Use
+MM-VW-011,B-MI 1161,VW Golf,2022,White,Diesel,128122,49,34000,Charlottenburg,2022-04-07,Available
+MM-VW-012,B-MI 1162,VW ID.4,2025,Blue,Electric,19595,89,42400,Friedrichshain,2025-12-02,In Use
+MM-VW-013,B-MI 1163,VW Golf,2023,Blue,Petrol,26713,52,35200,Prenzlauer Berg,2023-07-11,Available
+MM-VW-014,B-MI 1164,VW ID.4,2023,Silver,Electric,99833,78,46150,Charlottenburg,2023-04-17,Available
+MM-VW-015,B-MI 1165,VW Golf,2023,White,Diesel,79364,52,34350,Prenzlauer Berg,2024-01-17,Available
+MM-VW-016,B-MI 1166,VW ID.3,2025,Black,Electric,22881,61,41250,Friedrichshain,2026-01-04,Available
+MM-VW-017,B-MI 1167,VW ID.3,2022,Black,Electric,70472,66,41150,BER Airport,2022-04-11,Charging
+MM-VW-018,B-MI 1168,VW ID.3,2024,Black,Electric,26812,69,36500,Charlottenburg,2025-01-24,In Use
+MM-VW-019,B-MI 1169,VW Golf,2024,White,Diesel,22379,57,31450,Kreuzberg,2024-07-02,Available
+MM-VW-020,B-MI 1170,VW Polo,2025,Blue,Petrol,23586,45,27500,BER Airport,2025-05-03,Maintenance
+MM-VW-021,B-MI 1171,VW ID.4,2024,White,Electric,16617,75,50400,Mitte,2025-03-18,In Use
+MM-VW-022,B-MI 1172,VW ID.3,2024,Blue,Electric,22514,65,36000,Charlottenburg,2024-04-30,Available
+MM-VW-023,B-MI 1173,VW ID.3,2022,Silver,Electric,79928,64,37200,Prenzlauer Berg,2023-02-26,Available
+MM-VW-024,B-MI 1174,VW Golf,2023,Black,Petrol,84034,54,29500,Mitte,2023-07-14,In Use
+MM-VW-025,B-MI 1175,VW Golf,2025,Grey,Diesel,14149,56,31600,BER Airport,2026-02-04,Available
+MM-VW-026,B-MI 1176,VW ID.4,2025,Black,Electric,17829,80,51050,Prenzlauer Berg,2025-05-27,In Use
+MM-VW-027,B-MI 1177,VW Golf,2024,White,Petrol,14526,52,29400,Prenzlauer Berg,2024-11-06,Available
+MM-VW-028,B-MI 1178,VW ID.4,2025,Black,Electric,17010,80,44600,Mitte,2025-04-16,Maintenance
+MM-VW-029,B-MI 1179,VW Golf,2022,Grey,Petrol,89719,53,30250,Prenzlauer Berg,2022-04-12,In Use
+MM-VW-030,B-MI 1180,VW Polo,2025,Grey,Petrol,42649,40,23350,Prenzlauer Berg,2025-05-21,Available
+MM-VW-031,B-MI 1181,VW ID.3,2022,Grey,Electric,47302,67,42750,Friedrichshain,2022-05-06,Available
+MM-VW-032,B-MI 1182,VW ID.4,2024,White,Electric,31183,79,42200,Prenzlauer Berg,2025-03-11,Maintenance
+MM-VW-033,B-MI 1183,VW Golf,2023,Black,Petrol,38842,56,32050,Prenzlauer Berg,2024-01-19,Maintenance
+MM-VW-034,B-MI 1184,VW Polo,2024,Blue,Petrol,43931,43,23600,Friedrichshain,2025-03-21,Available
+MM-VW-035,B-MI 1185,VW Golf,2023,Silver,Petrol,46083,55,34450,Mitte,2024-02-19,Available
+MM-VW-036,B-MI 1186,VW ID.3,2021,Silver,Electric,141767,59,38250,Charlottenburg,2021-08-06,In Use
+MM-VW-037,B-MI 1187,VW ID.3,2023,Black,Electric,67207,67,42400,Charlottenburg,2024-03-10,Available
+MM-VW-038,B-MI 1188,VW ID.4,2024,White,Electric,28751,84,47000,Kreuzberg,2024-08-24,Available
+MM-VW-039,B-MI 1189,VW Polo,2023,Grey,Petrol,52539,41,24950,Prenzlauer Berg,2023-07-11,In Use
+MM-VW-040,B-MI 1190,VW Golf,2021,White,Petrol,98215,51,34450,Prenzlauer Berg,2021-10-16,Available
+MM-VW-041,B-MI 1191,VW Polo,2024,Silver,Petrol,51088,41,23000,Mitte,2025-01-04,In Use
+MM-VW-042,B-MI 1192,VW Golf,2025,White,Petrol,16526,50,28550,Mitte,2025-07-21,In Use
+MM-VW-043,B-MI 1193,VW Golf,2024,Grey,Diesel,13607,51,32350,Kreuzberg,2025-01-08,In Use
+MM-VW-044,B-MI 1194,VW Polo,2021,Black,Petrol,73518,44,25750,Prenzlauer Berg,2022-03-19,Available
+MM-VW-045,B-MI 1195,VW Polo,2024,White,Petrol,27285,43,23300,Mitte,2025-01-25,Available
+MM-VW-046,B-MI 1196,VW Golf,2023,Black,Petrol,40117,52,29400,Charlottenburg,2024-03-18,Available
+MM-VW-047,B-MI 1197,VW ID.3,2023,Grey,Electric,47250,62,42550,BER Airport,2023-03-16,Maintenance
+MM-VW-048,B-MI 1198,VW ID.3,2023,White,Electric,81733,69,38350,Kreuzberg,2023-12-07,Available
+MM-VW-049,B-MI 1199,VW ID.3,2026,Black,Electric,6235,65,41300,Prenzlauer Berg,2026-05-19,Available
+MM-VW-050,B-MI 1200,VW ID.4,2024,Black,Electric,42950,78,43950,Mitte,2024-04-26,In Use

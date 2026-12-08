@@ -1,0 +1,51 @@
+vehicle_id,license_plate,model,year_of_manufacture,color,fuel_type,mileage_km,daily_rate_eur,purchase_price_eur,berlin_hub,arrival_date,status
+MM-OPL-001,B-MI 1051,Opel Astra,2023,White,Plug-in Hybrid,58069,61,37600,Kreuzberg,2024-02-06,Available
+MM-OPL-002,B-MI 1052,Opel Corsa-e,2024,White,Electric,24567,51,33600,Kreuzberg,2025-03-10,In Use
+MM-OPL-003,B-MI 1053,Opel Corsa-e,2022,White,Electric,62605,57,35150,Prenzlauer Berg,2022-04-02,Available
+MM-OPL-004,B-MI 1054,Opel Astra,2022,Silver,Petrol,57298,51,27700,Charlottenburg,2022-06-18,Available
+MM-OPL-005,B-MI 1055,Opel Corsa-e,2023,Blue,Electric,72393,59,34500,Charlottenburg,2024-02-28,Available
+MM-OPL-006,B-MI 1056,Opel Corsa-e,2024,White,Electric,50065,53,31050,Prenzlauer Berg,2024-08-23,In Use
+MM-OPL-007,B-MI 1057,Opel Astra,2023,White,Petrol,78174,49,29300,Friedrichshain,2023-10-02,In Use
+MM-OPL-008,B-MI 1058,Opel Corsa-e,2026,White,Electric,13059,59,33050,Mitte,2026-05-19,In Use
+MM-OPL-009,B-MI 1059,Opel Corsa-e,2024,Blue,Electric,26943,52,34950,Friedrichshain,2024-03-20,In Use
+MM-OPL-010,B-MI 1060,Opel Corsa,2022,Black,Petrol,86340,39,20700,BER Airport,2022-10-26,Available
+MM-OPL-011,B-MI 1061,Opel Astra,2024,Silver,Petrol,69350,54,30300,Prenzlauer Berg,2024-05-29,In Use
+MM-OPL-012,B-MI 1062,Opel Astra,2023,Black,Plug-in Hybrid,25962,66,39000,Prenzlauer Berg,2023-06-09,Charging
+MM-OPL-013,B-MI 1063,Opel Corsa-e,2022,Silver,Electric,57506,55,30550,Friedrichshain,2023-02-10,In Use
+MM-OPL-014,B-MI 1064,Opel Astra,2024,Black,Petrol,66461,57,31800,Friedrichshain,2024-07-02,Available
+MM-OPL-015,B-MI 1065,Opel Corsa,2024,Grey,Petrol,75225,47,22750,Kreuzberg,2024-03-11,In Use
+MM-OPL-016,B-MI 1066,Opel Astra Electric,2026,White,Electric,13326,78,43800,Mitte,2026-02-15,Available
+MM-OPL-017,B-MI 1067,Opel Astra,2025,Silver,Plug-in Hybrid,14439,64,39000,BER Airport,2026-02-02,Available
+MM-OPL-018,B-MI 1068,Opel Astra,2024,Grey,Petrol,51166,51,32900,Charlottenburg,2024-04-18,In Use
+MM-OPL-019,B-MI 1069,Opel Corsa-e,2025,Black,Electric,37779,57,35700,Prenzlauer Berg,2025-07-04,In Use
+MM-OPL-020,B-MI 1070,Opel Corsa-e,2022,Silver,Electric,96041,56,34450,BER Airport,2022-05-07,Available
+MM-OPL-021,B-MI 1071,Opel Astra Electric,2024,Black,Electric,44746,70,40700,Friedrichshain,2024-03-19,Available
+MM-OPL-022,B-MI 1072,Opel Corsa-e,2021,White,Electric,122483,49,31350,Charlottenburg,2021-11-28,Charging
+MM-OPL-023,B-MI 1073,Opel Astra,2022,Black,Petrol,110296,55,31550,Mitte,2022-05-14,Available
+MM-OPL-024,B-MI 1074,Opel Corsa,2026,Grey,Petrol,4293,43,22100,BER Airport,2026-09-05,In Use
+MM-OPL-025,B-MI 1075,Opel Astra Electric,2024,Grey,Electric,56617,70,44600,Friedrichshain,2024-05-19,Available
+MM-OPL-026,B-MI 1076,Opel Corsa,2022,Silver,Petrol,30856,45,20700,Prenzlauer Berg,2022-09-08,Available
+MM-OPL-027,B-MI 1077,Opel Corsa-e,2021,Blue,Electric,132888,50,31200,Charlottenburg,2021-06-20,Maintenance
+MM-OPL-028,B-MI 1078,Opel Astra,2024,White,Petrol,15559,53,33100,Mitte,2024-11-30,Available
+MM-OPL-029,B-MI 1079,Opel Astra,2024,Grey,Plug-in Hybrid,30232,63,36300,Mitte,2025-03-27,Available
+MM-OPL-030,B-MI 1080,Opel Corsa,2024,Grey,Petrol,39941,46,22400,Charlottenburg,2024-03-27,Available
+MM-OPL-031,B-MI 1081,Opel Corsa-e,2023,Grey,Electric,28347,49,30400,Kreuzberg,2023-08-20,Available
+MM-OPL-032,B-MI 1082,Opel Corsa-e,2024,Blue,Electric,51753,52,32650,Friedrichshain,2024-07-21,In Use
+MM-OPL-033,B-MI 1083,Opel Corsa-e,2023,Black,Electric,52726,51,33600,Mitte,2023-07-11,Available
+MM-OPL-034,B-MI 1084,Opel Corsa,2024,White,Petrol,14725,39,22850,Charlottenburg,2024-10-29,Available
+MM-OPL-035,B-MI 1085,Opel Corsa,2023,Black,Petrol,79213,48,22750,Mitte,2023-06-17,In Use
+MM-OPL-036,B-MI 1086,Opel Astra,2024,White,Plug-in Hybrid,16705,60,36850,Kreuzberg,2024-11-27,Available
+MM-OPL-037,B-MI 1087,Opel Corsa-e,2026,White,Electric,9490,54,30700,Prenzlauer Berg,2026-02-27,Maintenance
+MM-OPL-038,B-MI 1088,Opel Corsa-e,2021,Black,Electric,116773,56,34500,Friedrichshain,2021-12-21,Available
+MM-OPL-039,B-MI 1089,Opel Astra Electric,2025,Silver,Electric,29139,65,41050,Friedrichshain,2025-09-28,Maintenance
+MM-OPL-040,B-MI 1090,Opel Corsa-e,2021,Black,Electric,39486,58,35300,Mitte,2021-12-31,Maintenance
+MM-OPL-041,B-MI 1091,Opel Corsa-e,2021,White,Electric,51690,57,31950,Charlottenburg,2021-11-07,Available
+MM-OPL-042,B-MI 1092,Opel Corsa,2023,Black,Petrol,27058,45,23050,Mitte,2023-09-26,In Use
+MM-OPL-043,B-MI 1093,Opel Corsa-e,2022,White,Electric,44010,59,35350,Mitte,2022-11-14,Available
+MM-OPL-044,B-MI 1094,Opel Astra,2023,Grey,Petrol,100073,52,31400,Kreuzberg,2023-04-08,Available
+MM-OPL-045,B-MI 1095,Opel Corsa-e,2025,Grey,Electric,9759,50,35700,Charlottenburg,2025-11-09,Available
+MM-OPL-046,B-MI 1096,Opel Astra,2024,Black,Petrol,19822,53,29450,Mitte,2024-08-01,In Use
+MM-OPL-047,B-MI 1097,Opel Astra,2026,Black,Petrol,1018,57,27600,BER Airport,2026-11-23,Available
+MM-OPL-048,B-MI 1098,Opel Astra,2025,Grey,Plug-in Hybrid,8967,61,41000,BER Airport,2025-11-30,Maintenance
+MM-OPL-049,B-MI 1099,Opel Corsa-e,2024,Black,Electric,55555,53,30150,Charlottenburg,2024-02-03,Available
+MM-OPL-050,B-MI 1100,Opel Astra,2022,Black,Petrol,77273,50,31150,Kreuzberg,2022-02-03,In Use
